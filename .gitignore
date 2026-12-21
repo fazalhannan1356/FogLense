@@ -1,0 +1,11 @@
+.venv
+__pycache__/
+data/O-HAZE.zip
+data/ohaze/
+third_party/PaddleDetection/
+*.py[cod]
+.env
+.env.*
+models/picodet_s_320_coco_lcnet/
+samples/comparison/scene-*.png
+results/comparison-images.png

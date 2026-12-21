@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FogLens · Image and video comparison</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui,sans-serif; color: #183e38; background: #eef3f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(1100px,calc(100% - 32px)); margin: 30px auto 60px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: clamp(2rem,5vw,3.25rem); letter-spacing: -.045em; }
+    h2 { margin: 0; font-size: 1.45rem; }
+    h3 { margin: 24px 0 10px; font-size: 1rem; }
+    p { margin: 8px 0 14px; color: #475c56; line-height: 1.5; }
+    nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    a { color: #215748; }
+    nav a,button { background:#215748; color:white; border:0; padding:9px 15px; border-radius:8px; font:inherit; text-decoration:none; cursor:pointer; }
+    a:focus-visible,button:focus-visible { outline: 3px solid #559a88; outline-offset: 3px; }
+    section { margin-top: 26px; padding: clamp(12px,3vw,24px); background: white; border: 1px solid #d5e2df; border-radius: 16px; }
+    .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    figure { margin:0; padding:0; border:1px solid #d5e2df; border-radius:10px; overflow:hidden; background:#f7faf9; }
+    figcaption { padding: 10px 12px; font-weight: 650; }
+    img,video { display:block; width:100%; height:auto; background:#162b26; }
+    .actions { display:flex; align-items:center; gap:10px; margin-bottom:14px; }
+    .note { font-size:.88rem; }
+    @media (max-width: 545px) { .pair { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>FogLens comparison</h1>
+    <nav aria-label="Demo media"><a href="#images">Images</a><a href="#video">Video</a></nav>
+  </header>
+  <p>Compare the original foggy inputs with the output from the trained AOD-Net model.</p>
+  <section id="images">
+    <h2>Foggy images</h2>
+    <p>A street frame with simulated fog, shown before and after AOD-Net.</p>
+    <div class="pair">
+      <figure><figcaption>Original foggy image</figcaption><img src="video-original.jpg" width="640" height="360" alt="Street frame with simulated fog"></figure>
+      <figure><figcaption>Refined image</figcaption><img src="video-refined.jpg" width="640" height="360" alt="Same street frame after AOD-Net"></figure>
+    </div>
+  </section>
+  <section id="video">
+    <h2>Foggy video</h2>
+    <p>The original street clip has simulated fog. The refined clip was processed one frame at a time.</p>
+    <div class="actions">
+      <button type="button" id="play-pair">Play both from start</button>
+      <button type="button" id="pause-pair">Pause both</button>
+    </div>
+    <div class="pair">
+      <figure><figcaption>Original foggy video</figcaption>
+        <video src="../foggy-street.mp4" poster="video-original.jpg" width="640" height="360" controls playsinline preload="metadata" aria-label="Original foggy video"></video>
+      </figure>
+      <figure><figcaption>Refined video</figcaption>
+        <video src="video-refined.mp4" poster="video-refined.jpg" width="640" height="360" controls playsinline preload="metadata" aria-label="Refined video"></video>
+      </figure>
+    </div>
+  </section>
+  <p class="note">Street footage adapted from <a href="https://commons.wikimedia.org/wiki/File:Traffic_on_a_cobbled_street_-_soundscape.webm">Sounds of Changes</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+</main>
+<script>
+  const players = Array.from(document.querySelectorAll("video"));
+  document.getElementById("play-pair").addEventListener("click", () => {
+    for (const player of players) {
+      player.currentTime = 0;
+      player.play().catch(() => {});
+    }
+  });
+  document.getElementById("pause-pair").addEventListener("click", () => {
+    for (const player of players) player.pause();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Data and model credits
+
+- PaddleDetection v2.8.1 and the PaddleDetection team’s pretrained PicoDet-S COCO export. The clone retains its upstream Apache 2.0 license. A copy is in this directory. [PaddleDetection](https://github.com/PaddlePaddle/PaddleDetection/tree/v2.8.1)
+- AOD-Net architecture by Boyi Li, Xiulian Peng, Zhangyang Wang, Jizheng Xu and Dan Feng (ICCV 2017). This project implements the architecture in Paddle and trains its own parameters. [AOD-Net paper](https://openaccess.thecvf.com/content_ICCV_2017/papers/Li_AOD-Net_All-In-One_Dehazing_ICCV_2017_paper.pdf)
+- O-HAZE by Codruta O. Ancuti, Cosmin Ancuti, Radu Timofte and Christophe De Vleeschouwer (CVPR Workshops 2018). Use the publisher’s archive for research. The dataset page does not state a redistribution license. Keep the local archive and extracted pairs outside version control. [O-HAZE](https://data.vision.ee.ethz.ch/cvl/ntire18/o-haze/)
+- Demo media adapted from Sounds of Changes, *Traffic on a cobbled street - soundscape*, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). FogLens excerpts and resizes the Ljubljana clip, removes the audio, and adds simulated haze. The sample image is a frame from the edited clip. [Source and credit](https://commons.wikimedia.org/wiki/File:Traffic_on_a_cobbled_street_-_soundscape.webm)

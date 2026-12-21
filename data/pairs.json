@@ -1,0 +1,218 @@
+[
+  {
+    "scene": "19",
+    "split": "train",
+    "hazy": "ohaze/hazy/19.png",
+    "clean": "ohaze/clean/19.png"
+  },
+  {
+    "scene": "22",
+    "split": "train",
+    "hazy": "ohaze/hazy/22.png",
+    "clean": "ohaze/clean/22.png"
+  },
+  {
+    "scene": "37",
+    "split": "train",
+    "hazy": "ohaze/hazy/37.png",
+    "clean": "ohaze/clean/37.png"
+  },
+  {
+    "scene": "11",
+    "split": "train",
+    "hazy": "ohaze/hazy/11.png",
+    "clean": "ohaze/clean/11.png"
+  },
+  {
+    "scene": "24",
+    "split": "train",
+    "hazy": "ohaze/hazy/24.png",
+    "clean": "ohaze/clean/24.png"
+  },
+  {
+    "scene": "10",
+    "split": "train",
+    "hazy": "ohaze/hazy/10.png",
+    "clean": "ohaze/clean/10.png"
+  },
+  {
+    "scene": "29",
+    "split": "train",
+    "hazy": "ohaze/hazy/29.png",
+    "clean": "ohaze/clean/29.png"
+  },
+  {
+    "scene": "33",
+    "split": "train",
+    "hazy": "ohaze/hazy/33.png",
+    "clean": "ohaze/clean/33.png"
+  },
+  {
+    "scene": "13",
+    "split": "train",
+    "hazy": "ohaze/hazy/13.png",
+    "clean": "ohaze/clean/13.png"
+  },
+  {
+    "scene": "04",
+    "split": "train",
+    "hazy": "ohaze/hazy/04.png",
+    "clean": "ohaze/clean/04.png"
+  },
+  {
+    "scene": "34",
+    "split": "train",
+    "hazy": "ohaze/hazy/34.png",
+    "clean": "ohaze/clean/34.png"
+  },
+  {
+    "scene": "05",
+    "split": "train",
+    "hazy": "ohaze/hazy/05.png",
+    "clean": "ohaze/clean/05.png"
+  },
+  {
+    "scene": "45",
+    "split": "train",
+    "hazy": "ohaze/hazy/45.png",
+    "clean": "ohaze/clean/45.png"
+  },
+  {
+    "scene": "25",
+    "split": "train",
+    "hazy": "ohaze/hazy/25.png",
+    "clean": "ohaze/clean/25.png"
+  },
+  {
+    "scene": "12",
+    "split": "train",
+    "hazy": "ohaze/hazy/12.png",
+    "clean": "ohaze/clean/12.png"
+  },
+  {
+    "scene": "32",
+    "split": "train",
+    "hazy": "ohaze/hazy/32.png",
+    "clean": "ohaze/clean/32.png"
+  },
+  {
+    "scene": "27",
+    "split": "train",
+    "hazy": "ohaze/hazy/27.png",
+    "clean": "ohaze/clean/27.png"
+  },
+  {
+    "scene": "39",
+    "split": "train",
+    "hazy": "ohaze/hazy/39.png",
+    "clean": "ohaze/clean/39.png"
+  },
+  {
+    "scene": "40",
+    "split": "train",
+    "hazy": "ohaze/hazy/40.png",
+    "clean": "ohaze/clean/40.png"
+  },
+  {
+    "scene": "30",
+    "split": "train",
+    "hazy": "ohaze/hazy/30.png",
+    "clean": "ohaze/clean/30.png"
+  },
+  {
+    "scene": "14",
+    "split": "train",
+    "hazy": "ohaze/hazy/14.png",
+    "clean": "ohaze/clean/14.png"
+  },
+  {
+    "scene": "26",
+    "split": "train",
+    "hazy": "ohaze/hazy/26.png",
+    "clean": "ohaze/clean/26.png"
+  },
+  {
+    "scene": "21",
+    "split": "train",
+    "hazy": "ohaze/hazy/21.png",
+    "clean": "ohaze/clean/21.png"
+  },
+  {
+    "scene": "23",
+    "split": "train",
+    "hazy": "ohaze/hazy/23.png",
+    "clean": "ohaze/clean/23.png"
+  },
+  {
+    "scene": "31",
+    "split": "train",
+    "hazy": "ohaze/hazy/31.png",
+    "clean": "ohaze/clean/31.png"
+  },
+  {
+    "scene": "42",
+    "split": "train",
+    "hazy": "ohaze/hazy/42.png",
+    "clean": "ohaze/clean/42.png"
+  },
+  {
+    "scene": "01",
+    "split": "val",
+    "hazy": "ohaze/hazy/01.png",
+    "clean": "ohaze/clean/01.png"
+  },
+  {
+    "scene": "20",
+    "split": "val",
+    "hazy": "ohaze/hazy/20.png",
+    "clean": "ohaze/clean/20.png"
+  },
+  {
+    "scene": "17",
+    "split": "val",
+    "hazy": "ohaze/hazy/17.png",
+    "clean": "ohaze/clean/17.png"
+  },
+  {
+    "scene": "44",
+    "split": "val",
+    "hazy": "ohaze/hazy/44.png",
+    "clean": "ohaze/clean/44.png"
+  },
+  {
+    "scene": "38",
+    "split": "val",
+    "hazy": "ohaze/hazy/38.png",
+    "clean": "ohaze/clean/38.png"
+  },
+  {
+    "scene": "36",
+    "split": "test",
+    "hazy": "ohaze/hazy/36.png",
+    "clean": "ohaze/clean/36.png"
+  },
+  {
+    "scene": "43",
+    "split": "test",
+    "hazy": "ohaze/hazy/43.png",
+    "clean": "ohaze/clean/43.png"
+  },
+  {
+    "scene": "03",
+    "split": "test",
+    "hazy": "ohaze/hazy/03.png",
+    "clean": "ohaze/clean/03.png"
+  },
+  {
+    "scene": "28",
+    "split": "test",
+    "hazy": "ohaze/hazy/28.png",
+    "clean": "ohaze/clean/28.png"
+  },
+  {
+    "scene": "06",
+    "split": "test",
+    "hazy": "ohaze/hazy/06.png",
+    "clean": "ohaze/clean/06.png"
+  }
+]

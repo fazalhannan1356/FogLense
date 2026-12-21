@@ -1,0 +1,31 @@
+{
+  "image_upload": true,
+  "image_sample_button": true,
+  "image_download_bytes": 116350,
+  "rejected_invalid_image": true,
+  "video_upload": true,
+  "live_preview": true,
+  "video_playback": true,
+  "video_download_bytes": 649527,
+  "observed_video_stages": [
+    "Removing fog",
+    "Detecting objects",
+    "Complete"
+  ],
+  "no_external_requests": true,
+  "mobile_no_horizontal_scroll": true,
+  "video": {
+    "kind": "video",
+    "stage": "Complete",
+    "frame": 60,
+    "total": 60,
+    "preview_frame": 58,
+    "counts": {
+      "car": 461,
+      "truck": 3,
+      "bus": 2
+    },
+    "fps": 9.82,
+    "done": true
+  }
+}

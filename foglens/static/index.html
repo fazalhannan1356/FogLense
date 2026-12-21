@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FogLens | Fog removal and detection</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell masthead">
+      <a class="wordmark" href="/" aria-label="FogLens home"><span class="logo">◈</span> FogLens</a>
+      <span class="local"><i></i> Local processing</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <h1>See through the fog.</h1>
+      <p>Remove haze and detect people and vehicles in an image or video.</p>
+    </section>
+    <div class="tabs" role="tablist" aria-label="Media type">
+      <button role="tab" id="tab-image" aria-controls="workspace" aria-selected="true" data-kind="image">Image</button>
+      <button role="tab" id="tab-video" aria-controls="workspace" aria-selected="false" data-kind="video">Video</button>
+    </div>
+    <section id="workspace" role="tabpanel" aria-labelledby="tab-image">
+      <div class="input-grid">
+        <form id="upload" class="card upload">
+          <label class="drop" for="media" id="drop">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <strong id="pick">Choose an image</strong>
+            <small id="formats">JPG, PNG or WebP · up to 20 MB</small>
+          </label>
+          <input id="media" name="file" type="file" accept="image/jpeg,image/png,image/webp" required>
+          <button type="submit" id="process" class="primary" disabled>Process image</button>
+        </form>
+        <aside class="card demo">
+          <img src="/samples/foggy-street.jpg" alt="Street scene with simulated haze">
+          <div><h2>Try a sample</h2><p id="demo-note">A street image with simulated fog.</p>
+            <button type="button" id="sample" class="secondary">Use sample image</button>
+            <p><a href="/samples/comparison/index.html">Open image and video comparisons</a></p>
+          </div>
+        </aside>
+      </div>
+      <div id="progress" class="card progress" hidden>
+        <div><strong id="stage" role="status" aria-live="polite"></strong><span id="detail"></span></div>
+        <progress id="bar" aria-label="Processing progress"></progress>
+      </div>
+      <section id="image-results" class="results" hidden aria-label="Image results">
+        <div class="image-grid">
+          <figure class="card"><figcaption>Original</figcaption><img id="original" alt="Original uploaded image"></figure>
+          <figure class="card"><figcaption>Defogged</figcaption><img id="defogged" alt="Image restored by AOD-Net"></figure>
+          <figure class="card"><figcaption>Detected</figcaption><img id="detected" alt="Restored image with object boxes"></figure>
+        </div>
+        <div class="card summary"><div><h2>Object counts</h2><p id="before"></p><p id="after"></p></div>
+          <a id="save-image" class="primary">Download image</a></div>
+      </section>
+      <section id="video-results" class="results" hidden aria-label="Video results">
+        <figure class="card video"><figcaption id="video-caption">Live preview</figcaption>
+          <img id="preview" alt="Latest processed video frame" hidden>
+          <video id="player" controls playsinline hidden></video>
+        </figure>
+        <div class="card summary"><div><h2 id="video-count-label">Preview frame counts</h2><p id="video-count"></p></div>
+          <a id="save-video" class="primary" hidden>Download video</a></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
