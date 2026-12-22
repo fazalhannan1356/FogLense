@@ -1,5 +1,7 @@
 # FogLens
 
+[Open browser demo](https://fazal-hannan.netlify.app/foglens-demo.html) · [Portfolio](https://fazal-hannan.netlify.app/)
+
 FogLens removes haze from images and video, then detects people and vehicles. It runs locally on a CPU and offers both a browser interface and an HTTP API for camera integrations.
 
 ![FogLens showing the original, defogged and detected views of a street scene](results/image-app.png)
