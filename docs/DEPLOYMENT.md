@@ -35,3 +35,7 @@ Verify the ready response, JSON detection metadata, sample image and video rende
 Use the existing screenshot, measured PSNR/SSIM and CPU FPS from `results/evaluation.json`. Clearly label the sample as simulated fog and the evaluation as five held-out pairs. Detection accuracy is unknown without ground-truth boxes. No physical USB or RTSP camera validation is claimed.
 
 See [camera API details](CAMERA-API.md).
+
+## Zero-cost browser inference
+
+[Public browser demo](https://fazal-hannan-ai-portfolio.encouragingchord32.chatgpt.site/foglens-demo.html) runs the project's exact trained AOD-Net weights on-device via a Web Worker. It is a dehazing-only demo; the full Python pipeline remains separate. The 320px input limit keeps CPU usage bounded and the uploaded image never leaves the device. The included Node test validates the convolution architecture against a fixed reference tensor and verifies a real sample change. Start the static demo locally with `python -m http.server 8080 --directory docs/browser-demo`, then open http://localhost:8080.

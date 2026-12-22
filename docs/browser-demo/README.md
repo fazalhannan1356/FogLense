@@ -1,0 +1,3 @@
+# Browser inference
+
+The same checkpoint used by FogLens is exported to JSON and evaluated by a five-layer client-side implementation. To run, serve this directory with any static HTTP server. Test the numerical core with `node test.js`. The fixture was generated independently with SciPy `correlate2d` using FP32 checkpoint weights, fixed seeded input, zero padding, ReLU and the published architecture. The output must match within 1e-4. This test does not establish end-to-end Paddle parity or detection accuracy. Sample and architecture credits appear on the demo page. The browser implementation is intended for image-only proof of concept.

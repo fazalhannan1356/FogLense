@@ -20,6 +20,8 @@ FogLens removes haze from images and video, then detects people and vehicles. It
 
 ## Try the demo
 
+**[Run live AOD-Net dehazing in your browser](https://fazal-hannan-ai-portfolio.encouragingchord32.chatgpt.site/foglens-demo.html).** Uses the project's trained AOD-Net checkpoint on-device. Processes images without sending them to a server. This lightweight public demo does not run PicoDet, video inference or the camera API. See [browser inference source](docs/browser-demo/index.html) and [deployment notes](docs/DEPLOYMENT.md).
+
 Open [the comparison page](samples/comparison/index.html) from a local copy of the repository to play the original and refined street clip side by side. The sample has simulated fog. The comparison works offline without a server. [See the video comparison screenshot](results/comparison-video.png).
 
 ## Run the app
