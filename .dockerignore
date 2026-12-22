@@ -1,0 +1,11 @@
+.git
+.venv
+third_party
+__pycache__
+**/__pycache__
+*.pyc
+.env*
+data/O-HAZE.zip
+data/O-HAZE/
+output/
+*.log

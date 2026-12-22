@@ -1,10 +1,26 @@
 # FogLens
 
+**Applied computer vision · CPU inference · FastAPI**
+
 FogLens removes haze from images and video, then detects people and vehicles. It runs locally on a CPU and offers both a browser interface and an HTTP API for camera integrations.
 
 ![FogLens showing the original, defogged and detected views of a street scene](results/image-app.png)
 
+## Quick project overview
+
+| Capability | Implementation |
+|---|---|
+| Haze removal | AOD-Net, trained on paired O-HAZE scenes |
+| Object detection | Official COCO-pretrained PicoDet-S |
+| Application | Browser UI and camera-frame HTTP API |
+| Inference | Local CPU runtime |
+| Deployment status | Local prototype; container deployment candidate (not yet build-tested) |
+
+**Important:** FogLens is a research and monitoring prototype, not validated for driving decisions or vehicle control. Detection accuracy is unmeasured.
+
 ## Try the demo
+
+**[Run live AOD-Net dehazing in your browser](https://fazal-hannan-ai-portfolio.encouragingchord32.chatgpt.site/foglens-demo.html).** Uses the project's trained AOD-Net checkpoint on-device. Processes images without sending them to a server. This lightweight public demo does not run PicoDet, video inference or the camera API. See [browser inference source](docs/browser-demo/index.html) and [deployment notes](docs/DEPLOYMENT.md).
 
 Open [the comparison page](samples/comparison/index.html) from a local copy of the repository to play the original and refined street clip side by side. The sample has simulated fog. The comparison works offline without a server. [See the video comparison screenshot](results/comparison-video.png).
 
@@ -20,6 +36,10 @@ The tested setup uses Ubuntu 24.04 x86-64 and Python 3.12. Install Python 3.12 w
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Leave the server terminal open while uploading an image or video. The page includes bundled samples and previews video processing before offering the finished MP4.
 
 Setup downloads the dependencies, PaddleDetection v2.8.1 source and the official PicoDet-S inference export. The trained AOD-Net checkpoint and its CPU inference export are bundled. After setup, the app uses local model files and runs offline.
+
+## Container and remote deployment
+
+See the [deployment guide](docs/DEPLOYMENT.md) for a Docker smoke test, proxy and access-control requirements. The container configuration requires verification on a Linux amd64 Docker host.
 
 ## Connect a camera
 
