@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Run the trained FogLens AOD-Net defogging checkpoint directly in your browser."><title>FogLens | Live browser inference</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demo.css"></head>
+<body>
+<header class="header"><a class="brand" href="https://github.com/fazalhannan1356"><span class="monogram">FH</span><span>Fazal Hannan<span class="brand-sub">Applied AI & Data</span></span></a><nav><a href="https://github.com/fazalhannan1356">Portfolio</a><a href="https://github.com/fazalhannan1356/FogLense">Case study</a></nav></header>
+<main class="shell demo">
+<p class="eyebrow"><span class="tiny-line"></span> LIVE BROWSER INFERENCE</p><h1>FogLens <em>Dehaze.</em></h1>
+<p class="demo-intro">Try the actual trained AOD-Net checkpoint from my FogLens project. All inference runs on your device. No server uploads, API keys or paid compute.</p>
+<div class="demo-controls"><button class="primary" id="sample">Run sample</button><label class="secondary picker" for="file">Choose an image<input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label><button class="secondary" id="download" disabled>Save result</button></div>
+<p class="demo-status" id="status" aria-live="polite">Select the sample or upload an image to begin.</p>
+<div class="demo-results">
+<figure><figcaption>Input <span id="resolution"></span></figcaption><div class="canvas-wrap"><canvas id="original" aria-label="Original input"></canvas></div></figure>
+<figure><figcaption>Restored <span id="timing"></span></figcaption><div class="canvas-wrap"><canvas id="restored" aria-label="Dehazed output"></canvas><p id="empty">Your model output will appear here.</p></div></figure>
+</div>
+<div class="demo-details"><article><h2>What runs here</h2><p>Five convolution layers with ReLU, skip connections, K-map estimation and pixel reconstruction. The checkpoint is exported from the original PaddlePaddle model. Browser inputs are resized to a maximum side of 320 pixels.</p></article><article><h2>What does not run here</h2><p>This demo runs dehazing only, not PicoDet object detection, live video or the FastAPI camera API. It is a research prototype, not a validated safety system. The reported repository performance uses a different Python/CPU pipeline.</p></article></div>
+<p class="note">Sample adapted from Sounds of Changes: <a href="https://commons.wikimedia.org/wiki/File:Traffic_on_a_cobbled_street_-_soundscape.webm" target="_blank" rel="noopener">Traffic on a cobbled street</a>, CC BY 3.0; resized with simulated haze by the FogLens project. Architecture: <a href="https://openaccess.thecvf.com/content_ICCV_2017/papers/Li_AOD-Net_All-In-One_Dehazing_ICCV_2017_paper.pdf" target="_blank" rel="noopener">Li et al., ICCV 2017</a>.</p>
+<div class="actions"><a class="primary" href="https://github.com/fazalhannan1356/FogLense">Read the full case study</a><a class="secondary" href="https://github.com/fazalhannan1356/FogLense" target="_blank" rel="noopener">Source repository</a></div>
+</main>
+<footer class="shell footer"><a href="https://github.com/fazalhannan1356">Fazal Hannan</a><span>Client-side demo · 2026</span></footer>
+<script src="foglens-demo.js"></script>
+</body></html>

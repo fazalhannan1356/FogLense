@@ -6,6 +6,8 @@ FogLens removes haze from images and video, then detects people and vehicles. It
 
 ## Try the demo
 
+The [browser inference companion](docs/browser-demo/README.md) runs actual trained AOD-Net dehazing locally on your device, without upload or server compute. It supports image selection and result download; object detection and the video/camera backend are not included in this browser-only companion. To run it locally, use `python -m http.server 8000 --directory docs/browser-demo` and open http://localhost:8000.
+
 Open [the comparison page](samples/comparison/index.html) from a local copy of the repository to play the original and refined street clip side by side. The sample has simulated fog. The comparison works offline without a server. [See the video comparison screenshot](results/comparison-video.png).
 
 ## Run the app
